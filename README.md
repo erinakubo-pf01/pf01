@@ -180,11 +180,11 @@ PWA対応は、ホーム画面への追加など実現可能な範囲を検証�
 
 #### 初回リリース版（MVP）
 
-![MVP画面遷移図](docs/screen-flow-mvp.png)
+[初回リリース版（MVP）画面遷移図](docs/screen-flow-mvp.png)
 
 #### 将来拡張版
 
-![将来拡張版画面遷移図](docs/screen-flow-future.png)
+[将来拡張版画面遷移図](docs/screen-flow-future.png)
 
 ### 設計資料
 
