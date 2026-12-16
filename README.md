@@ -174,7 +174,7 @@ PWA対応は、ホーム画面への追加など実現可能な範囲を検証�
 
 ### 設計書
 
-[システム設計書 Ver.3.0（Word）](docs/design-document-ver3.0.docx)
+[システム設計書 Ver.3.0（Wordファイルをダウンロード）](docs/design-document-ver3.0.docx)
 
 ### 画面遷移図
 
